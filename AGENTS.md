@@ -2,6 +2,15 @@
 
 lmaudio is a static executable for audio synthesis, physical models, filters, effects and analysis, scripted from lmscript. This public repository holds only the README, docs, images, audio, examples and install scripts (MIT, `LICENSE-examples`). Implementation source lives privately in `lmctlhq/lmaudio`; do not look for it here.
 
+## Relationships
+
+```repo-map
+repo: lmctl-ai/lmaudio
+depends_on: lmctl-ai/lmctl, lmctl-ai/lmdraw
+docs_for: lmctlhq/lmaudio
+```
+
+
 ## Layout
 
 - `README.md`: gallery; every picture and WAV comes from an example.
