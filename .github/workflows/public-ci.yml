@@ -29,6 +29,18 @@ jobs:
         shell: bash
         run: bash scripts/install-hosts.sh
 
+      - name: Discover host schemas for lmscript --check
+        shell: bash
+        run: |
+          set -euo pipefail
+          warm="$RUNNER_TEMP/load-schemas.lms"
+          : > "$warm"
+          for cli in $(grep -rhoE 'cli="[A-Za-z0-9_-]+"' examples | cut -d'"' -f2 | sort -u); do
+            if command -v "$cli" >/dev/null; then echo "load_schema(cli=\"$cli\");" >> "$warm"; fi
+          done
+          cat "$warm"
+          lmscript "$warm"
+
       - name: Check README links, images, and autorun targets
         shell: bash
         run: |
