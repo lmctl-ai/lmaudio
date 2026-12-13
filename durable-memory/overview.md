@@ -10,4 +10,5 @@ lmaudio is a static executable for offline audio synthesis, physical modeling, f
 
 - `lmctl-ai/lmctl` provides the lmscript compiler and autorun tooling.
 - `lmctl-ai/lmdraw` provides diagram rendering for gallery examples.
+- `lmctl-ai/lmplot` renders every gallery figure.
 - `lmctlhq/lmaudio` contains the private implementation documented by this checkout.

@@ -8,7 +8,7 @@ Start with the [durable memory index](durable-memory/index.md) for repository co
 
 ```repo-map
 repo: lmctl-ai/lmaudio
-depends_on: lmctl-ai/lmctl, lmctl-ai/lmdraw
+depends_on: lmctl-ai/lmctl, lmctl-ai/lmdraw, lmctl-ai/lmplot
 docs_for: lmctlhq/lmaudio
 ```
 
